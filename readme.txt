@@ -1,51 +1,74 @@
 === Awesome Parallax Effects ===
 Contributors: saiarlen
-Tags: Elementor, Page Builder, Effects, Parallax, Animation
-Donate link: https://www.arlencode.com
-Requires at least: 4.7
-Tested up to: 5.8
-Requires PHP: 5.6
-Stable tag: 1.0.0
+Tags: parallax, animations, gutenberg, elementor, effects
+Donate link: https://www.saiarlen.com
+Requires at least: 5.8
+Tested up to: 7.2
+Requires PHP: 7.4
+Stable tag: 1.1.0
 License: GPLv2
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-This plugin use to adds parallax animations on any images/videos. The prallax effect is directly applied to image or video tags and their containers and it is supported with both Elementor and Visual Composer.
+Add smooth, lightweight parallax animations to images, videos, and containers via Gutenberg, Elementor, WPBakery, or shortcodes.
 
 == Description ==
-This plugin is a tiny Vanilla JS library that adds parallax animations on any images and it stands out for its ease and its visual rendering. The parallax effect is directly applied to image tags, there is no need to use background images.
-**You can find demo after installing the plugin**
 
+**Awesome Parallax Effects** brings smooth, hardware-accelerated parallax scrolling animations to any image, video, or container on your WordPress site—powered by vanilla JavaScript (`simpleParallax`) with **zero jQuery dependency**.
+
+Whether you design pages with the **WordPress Block Editor (Gutenberg)**, **Elementor**, **WPBakery**, or custom theme templates, you can apply subtle or dramatic parallax motion in seconds.
+
+### Key Features
+
+* **Gutenberg Block Editor Integration:** Select a parallax effect directly from the **Awesome Parallax Effect** panel in the right sidebar for Image, Cover, Video, Media & Text, and Group blocks—no manual CSS typing required.
+* **13 Ready-to-Use Parallax Styles:** Choose from subtle (`1.3x`), strong (`1.6x`), multi-directional (`up`, `down`, `left`, `right`, diagonals), and overflow effects.
+* **Shortcode Support:** Wrap any content with `[awp_parallax effect="awp_effect1_up" scale="1.4" delay="0.2"]...[/awp_parallax]` with optional custom scale and transition delay.
+* **Page Builder Friendly:** Works with Elementor, WPBakery, Divi, or custom HTML—just paste any `awp_effect*` class (with one-click copy in **AWP Effects**).
+* **Performance & Accessibility Built In:** Only initializes when parallax elements exist on the page, automatically respects `prefers-reduced-motion: reduce`, and includes an optional toggle to disable parallax on mobile screens.
+
+### Available Effect Classes
+
+* **Effect 1 (Subtle 1.3x):** `awp_effect1_up`, `awp_effect1_right`, `awp_effect1_down`, `awp_effect1_left`, `awp_effect1_up_left`, `awp_effect1_up_right`, `awp_effect1_down_left`, `awp_effect1_left_right`
+* **Effect 2 (Strong 1.6x):** `awp_effect2_up`, `awp_effect2_right`, `awp_effect2_down`, `awp_effect2_left`
+* **Effect 3 (Overflow):** `awp_effect3`
 
 == Installation ==
-Automatic Plugin Installation 
 
-Navigate to Plugins > Add New.
-Use the search form in the top-right to search by keyword, author or tag.
-On the search results that appear, click a plugin’s title to read more about it. This page may contain installation notes, plugin documentation or other useful information.
-Click the Install Now button to install the plugin.
-Click Activate to activate the plugin.
-Top ↑
+= Automatic Installation =
+1. Go to **Plugins → Add New** in your WordPress Admin.
+2. Search for **Awesome Parallax Effects**.
+3. Click **Install Now** and then **Activate**.
 
-Manual Upload via WordPress Admin 
-
-Navigate to Plugins > Add New.
-Click the Upload Plugin button at the top of the screen.
-Select the zip file from your local filesystem.
-Click the Install Now button.
-When the installation is complete, you’ll see “Plugin installed successfully.” Click the Activate Plugin button at the bottom of the page.
-
+= Manual Installation =
+1. Upload `Awesome-Parallax-Effects` to `/wp-content/plugins/` (or upload the `.zip` via **Plugins → Add New → Upload Plugin**).
+2. Activate the plugin through the **Plugins** menu.
+3. Select a parallax effect in the Gutenberg Block Inspector or open **AWP Effects** in WordPress Admin for class names, live demos, and settings.
 
 == Frequently Asked Questions ==
-Q. Can We use this plugin in any page builder?
-A. Yes! you can
+
+= Can I use this plugin with Gutenberg, Elementor, or WPBakery? =
+Yes! In Gutenberg, select any Image, Cover, Video, Media & Text, or Group block and use the **Awesome Parallax Effect** panel in the right sidebar. For Elementor, WPBakery, or custom HTML, add any `awp_effect*` class or use the `[awp_parallax]` shortcode.
+
+= Does it work without jQuery? =
+Yes. It runs on pure vanilla JavaScript (`simpleParallax`) and only initializes on pages where parallax elements are present.
+
+= Can I disable parallax on mobile or for reduced-motion users? =
+Yes! Open **AWP Effects** in your WordPress Admin to toggle `prefers-reduced-motion` support (enabled by default) and mobile disabling.
 
 == Screenshots ==
-1. Sample Effects
-
+1. AWP Effects admin page with one-click class copy, live demos, and settings
+2. Gutenberg Block Editor sidebar with the Awesome Parallax Effect selector
 
 == Changelog ==
-1.0.0
+= 1.1.0 =
+* Added Gutenberg Block Editor **Awesome Parallax Effect** sidebar control for Image, Cover, Video, Media & Text, and Group blocks.
+* Added `[awp_parallax]` shortcode support (with optional `scale` and `delay` attributes) and `uninstall.php` cleanup.
+* Redesigned **AWP Effects** admin page with native WordPress UI, one-click class copy buttons, live demos, and Performance & Accessibility settings.
+* Upgraded frontend initialization (`awp-frontend.js`) to only run when parallax elements exist, respect `prefers-reduced-motion`, and support disabling on mobile.
+* Fixed `wp_enqueue_script()` dependency parameter type (`array()`) and verified compatibility with WordPress 7.1 and PHP 7.4–8.5.
+
+= 1.0.0 =
 09/11/2021 Initial release.
 
 == Upgrade Notice ==
-It is the Initial Plugin Version
+= 1.1.0 =
+Major update: adds Gutenberg Block Editor parallax controls, `[awp_parallax]` shortcode, redesigned admin UI, accessibility/performance settings, and WordPress 7.1 & PHP 8+ compatibility.
